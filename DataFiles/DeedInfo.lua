@@ -39,6 +39,7 @@ _DEED_LOG_PAGE_TABS = {
         [I_CORSAIRS_OF_UMBAR] = "I_CORSAIRS_OF_UMBAR_STR";
         [I_THE_LEGACY_OF_MORGOTH] = "I_THE_LEGACY_OF_MORGOTH_STR";
         [I_KINGDOMS_OF_HARAD] = "I_KINGDOMS_OF_HARAD_STR";
+        [I_DRAUGARDH] = "I_DRAUGARDH_STR";
     };
     [HOBBIES] = {
         -- Hobbies
@@ -110,6 +111,7 @@ _DEED_LOG_PAGE_TABS = {
         -- Mordor
         [M_GORGOROTH] = "M_GORGOROTH_STR";
         [M_IMLAD_MORGUL] = "M_IMLAD_MORGUL_STR";
+        [M_DRAUGARDH] = "M_DRAUGARDH_STR";
     };
     [HARADWAITH] = {
         -- Haradwaith
@@ -1091,7 +1093,6 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
            [36] = {["ID"] = 1879442931; }; -- The Hiddenhoard of Abnankâra - Original Challenger
         };
         -- Return to Carn Dûm
-
         [I_RETURN_TO_CARN_DUM] = {
             [1] = {["ID"] = 1879458871; }; -- Uneasy Lies The Crown
             [2] = {["ID"] = 1879459431; }; -- Discovery: Carn Dûm
@@ -1284,6 +1285,37 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
            [36] = {["ID"] = 1879520129; }; -- The Folly of Nagakhêdi -- Leading the Charge
            [37] = {["ID"] = 1879520127; }; -- The Folly of Nagakhêdi -- Original Challenger
            [38] = {["ID"] = 1879528304; }; -- Pagru-kirít, The Garden of Corpses -- Tier 3 -- Leading the Charge
+        };
+        -- Draugardh
+        [I_DRAUGARDH] = {
+            [1] = {["ID"] = 1879530451; }; -- DNT Instance Meta
+            [2] = {["ID"] = 1879530450; ["TIER"] = 1; }; -- DNT - 3-man Meta
+            [3] = {["ID"] = 1879530424; ["TIER"] = 2; }; -- Sutun Baka: Hunter or Hunted -- Tier 1
+            [4] = {["ID"] = 1879530425; ["TIER"] = 2; }; -- Sutun Baka: Hunter or Hunted -- Tier 2
+            [5] = {["ID"] = 1879530423; ["TIER"] = 2; }; -- Sutun Baka: Hunter or Hunted -- Tier 3
+            [6] = {["ID"] = 1879530446; ["TIER"] = 2; }; -- Sutun Baka: Hunter or Hunted - Hunting Gaurhoth and Draugrim
+            [7] = {["ID"] = 1879530455; ["TIER"] = 1; }; -- Vanquisher of Ancothrond, the Fang-fort
+            [8] = {["ID"] = 1879530430; ["TIER"] = 2; }; -- Ancothrond, the Fang-fort -- Tier 1
+            [9] = {["ID"] = 1879530428; ["TIER"] = 2; }; -- Ancothrond, the Fang-fort -- Tier 2
+           [10] = {["ID"] = 1879530429; ["TIER"] = 2; }; -- Ancothrond, the Fang-fort -- Tier 3
+           [11] = {["ID"] = 1879530447; ["TIER"] = 2; }; -- Ancothrond, the Fang-fort - The Flesh Menagerie
+           [12] = {["ID"] = 1879530454; ["TIER"] = 1; }; -- Vanquisher of Ost Morthil, the Black Thorn
+           [13] = {["ID"] = 1879530431; ["TIER"] = 2; }; -- Ost Morthil, the Black Thorn -- Tier 1
+           [14] = {["ID"] = 1879530427; ["TIER"] = 2; }; -- Ost Morthil, the Black Thorn -- Tier 2
+           [15] = {["ID"] = 1879530426; ["TIER"] = 2; }; -- Ost Morthil, the Black Thorn -- Tier 3
+           [16] = {["ID"] = 1879530453; ["TIER"] = 2; }; -- Ost Morthil, the Black Thorn - Eye Pokers
+           [17] = {["ID"] = 1879529898; ["TIER"] = 1; }; -- Deeds of Bâr Guruthos, the Houses of Fear
+           [18] = {["ID"] = 1879529895; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear - Tier 1
+           [19] = {["ID"] = 1879529896; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear - Tier 2
+           [20] = {["ID"] = 1879529894; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear - Tier 3
+           [21] = {["ID"] = 1879530416; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear -- Were-creatures
+           [22] = {["ID"] = 1879529900; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear -- Elugor's Challenge
+           [23] = {["CAT_ID"] = 282; }; -- Not Actively Achievable
+           [24] = {["ID"] = 1879530452; }; -- Sutun Baka: Hunter or Hunted -- Tier 3 -- Leading the Charge
+           [25] = {["ID"] = 1879530448; }; -- Ancothrond, the Fang-fort -- Tier 3 -- Leading the Charge
+           [26] = {["ID"] = 1879530449; }; -- Ost Morthil, the Black Thorn -- Tier 3 -- Leading the Charge
+           [27] = {["ID"] = 1879529897; }; -- Bâr Guruthos, the Houses of Fear -- Leading the Charge
+           [28] = {["ID"] = 1879529899; }; -- Bâr Guruthos, the Houses of Fear -- Original Challenger
         };
     };
     -- Hobbies
@@ -2544,13 +2576,16 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
            [41] = {["ID"] = 1879464037; }; -- The Song of Waves and Wind
            [42] = {["ID"] = 1879482570; }; -- A Letter From Caebar
            [43] = {["ID"] = 1879482571; }; -- A Letter From Caebar
-           [44] = {["CAT_ID"] = 169; }; -- Miscellaneous
-           [45] = {["ID"] = 1879324024; }; -- A Most Curious Hobbit
-           [46] = {["ID"] = 1879297370; }; -- Epic Battles Await
-           [47] = {["CAT_ID"] = 170; }; -- Not Actively Achievable
-           [48] = {["ID"] = 1879234462; }; -- Discovering the Descendant
-           [49] = {["ID"] = 1879234463; }; -- Horsing Around
-           [50] = {["ID"] = 1879238494; }; -- An Unusual Arrival
+           [44] = {}; -- The Wolves of Mordor
+           [45] = {["ID"] = 1879534374; }; -- A Message from Ranger Orthonn
+           [46] = {["ID"] = 1879534373; }; -- ...and the Verses of Victory
+           [47] = {["CAT_ID"] = 169; }; -- Miscellaneous
+           [48] = {["ID"] = 1879324024; }; -- A Most Curious Hobbit
+           [49] = {["ID"] = 1879297370; }; -- Epic Battles Await
+           [50] = {["CAT_ID"] = 170; }; -- Not Actively Achievable
+           [51] = {["ID"] = 1879234462; }; -- Discovering the Descendant
+           [52] = {["ID"] = 1879234463; }; -- Horsing Around
+           [53] = {["ID"] = 1879238494; }; -- An Unusual Arrival
         };
         -- Reputation
         [CRE_REPUTATION] = {
@@ -2977,83 +3012,101 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
           [421] = {["ID"] = 1879520521; ["TIER"] = 2; }; -- Friend of the Hunter's Guild of Mûr Ghala
           [422] = {["ID"] = 1879520522; ["TIER"] = 3; }; -- Acquaintance of the Hunter's Guild of Mûr Ghala
           [423] = {["ID"] = 1879520518; ["TIER"] = 4; }; -- Neutral with the Hunter's Guild of Mûr Ghala
-          [424] = {["CAT_ID"] = 306; }; -- - Crafting Events -
-          [425] = {["CAT_ID"] = 289; ["TIER"] = 1; }; -- - The Combe Forester Event -
-          [426] = {["ID"] = 1879467122; ["TIER"] = 1; }; -- Is a Lumberjack
-          [427] = {["ID"] = 1879467125; ["TIER"] = 1; }; -- Sleep at Night
-          [428] = {["ID"] = 1879467127; ["TIER"] = 1; }; -- Eats Their Bread
-          [429] = {["ID"] = 1879467133; ["TIER"] = 1; }; -- Hangs in Taverns
-          [430] = {["ID"] = 1879467139; ["TIER"] = 1; }; -- Hacks All Day
-          [431] = {["ID"] = 1879467142; ["TIER"] = 1; }; -- Drinks Their Bread
-          [432] = {["ID"] = 1879467151; ["TIER"] = 1; }; -- Cuts Down Trees
-          [433] = {["ID"] = 1879467152; ["TIER"] = 1; }; -- Feels Strong
-          [434] = {["ID"] = 1879467129; ["TIER"] = 1; }; -- The Competitive Forester - Tier V
-          [435] = {["ID"] = 1879467126; ["TIER"] = 2; }; -- The Competitive Forester - Tier IV
-          [436] = {["ID"] = 1879467145; ["TIER"] = 3; }; -- The Competitive Forester - Tier III
-          [437] = {["ID"] = 1879467140; ["TIER"] = 4; }; -- The Competitive Forester - Tier II
-          [438] = {["ID"] = 1879467149; ["TIER"] = 5; }; -- The Competitive Forester - Tier I
-          [439] = {["CAT_ID"] = 307; ["TIER"] = 1; }; -- - The Hard Tack Crafting Event -
-          [440] = {["ID"] = 1879489238; ["TIER"] = 1; }; -- Clod
-          [441] = {["ID"] = 1879489234; ["TIER"] = 2; }; -- Bean-spiller
-          [442] = {["ID"] = 1879489242; ["TIER"] = 3; }; -- Party Foul
-          [443] = {["ID"] = 1879489251; ["TIER"] = 1; }; -- Failure to Fire the Forge
-          [444] = {["ID"] = 1879489254; ["TIER"] = 2; }; -- The Lummox
-          [445] = {["ID"] = 1879489259; ["TIER"] = 3; }; -- Often Clumsy
-          [446] = {["ID"] = 1879489269; ["TIER"] = 1; }; -- The Competitive Cook - Tier V
-          [447] = {["ID"] = 1879489267; ["TIER"] = 2; }; -- The Competitive Cook - Tier IV
-          [448] = {["ID"] = 1879489265; ["TIER"] = 3; }; -- The Competitive Cook - Tier III
-          [449] = {["ID"] = 1879489264; ["TIER"] = 4; }; -- The Competitive Cook - Tier II
-          [450] = {["ID"] = 1879489263; ["TIER"] = 5; }; -- The Competitive Cook - Tier I
-          [451] = {["ID"] = 1879489266; ["TIER"] = 1; }; -- The Competitive Prospector - Tier V
-          [452] = {["ID"] = 1879489268; ["TIER"] = 2; }; -- The Competitive Prospector - Tier IV
-          [453] = {["ID"] = 1879489270; ["TIER"] = 3; }; -- The Competitive Prospector - Tier III
-          [454] = {["ID"] = 1879489271; ["TIER"] = 4; }; -- The Competitive Prospector - Tier II
-          [455] = {["ID"] = 1879489262; ["TIER"] = 5; }; -- The Competitive Prospector - Tier I
-          [456] = {["CAT_ID"] = 305; }; -- - Veil of the Nine -
-          [457] = {["ID"] = 1879489366; }; -- Defeat each of the Nine
-          [458] = {["ID"] = 1879487903; ["TIER"] = 1; }; -- Defeat the Grim Southron
-          [459] = {["ID"] = 1879487978; ["TIER"] = 1; }; -- Defeat the Forsaken Reaver
-          [460] = {["ID"] = 1879487977; ["TIER"] = 1; }; -- Defeat the Gloom of Nurn
-          [461] = {["ID"] = 1879487976; ["TIER"] = 1; }; -- Defeat the Black Blade of Lebennin
-          [462] = {["ID"] = 1879487975; ["TIER"] = 1; }; -- Defeat the Bane of Rhûn
-          [463] = {["ID"] = 1879487974; ["TIER"] = 1; }; -- Defeat the High Sorcerer of Harad
-          [464] = {["ID"] = 1879487973; ["TIER"] = 1; }; -- Defeat the Woe of Khand
-          [465] = {["ID"] = 1879487972; ["TIER"] = 1; }; -- Defeat the Cursed Rider
-          [466] = {["ID"] = 1879487969; ["TIER"] = 1; }; -- Defeat the Witch-king
-          [467] = {["CAT_ID"] = 344; }; -- - Veil of the Nine - Baubles -
-          [468] = {["ID"] = 1879525239; }; -- Earned Bauble - Effigy of the Grim Southron
-          [469] = {["ID"] = 1879525244; }; -- Earned Bauble - Effigy of the Forsaken Reaver
-          [470] = {["ID"] = 1879525245; }; -- Earned Bauble - Effigy of the Gloom of Nurn
-          [471] = {["ID"] = 1879525246; }; -- Earned Bauble - Effigy of the Black Blade of Lebennin
-          [472] = {["ID"] = 1879525247; }; -- Earned Bauble - Effigy of the Bane of Rhûn
-          [473] = {["ID"] = 1879525240; }; -- Earned Bauble - Effigy of the High Sorcerer of Harad
-          [474] = {["ID"] = 1879525241; }; -- Earned Bauble - Effigy of the Woe of Khand
-          [475] = {["ID"] = 1879525242; }; -- Earned Bauble - Effigy of the Cursed Rider
-          [476] = {["ID"] = 1879525243; }; -- Earned Bauble - Effigy of the Witch-king
-          [477] = {["ID"] = 1879531432; }; -- Earned Decoration - Nazgûl Riders
-          [478] = {["ID"] = 1879531433; }; -- Earned Decoration - Nazgûl Ring
-          [479] = {["CAT_ID"] = 240; }; -- Not Actively Achievable
-          [480] = {["CAT_ID"] = 241; ["TIER"] = 1; }; -- - The Tournament of the Twins -
-          [481] = {["ID"] = 1879407709; }; -- The Tournament of the Twins - Exalted Champion of Rivendell
-          [482] = {["ID"] = 1879407711; ["TIER"] = 1; }; -- The Tournament of the Twins - Champion of Rivendell
-          [483] = {["ID"] = 1879407713; ["TIER"] = 2; }; -- The Tournament of the Twins - Hero's Frame
-          [484] = {["ID"] = 1879407714; ["TIER"] = 3; }; -- The Tournament of the Twins - Favoured of Elrond
-          [485] = {["ID"] = 1879407719; ["TIER"] = 4; }; -- The Tournament of the Twins - Gladiator's Frame
-          [486] = {["ID"] = 1879407720; ["TIER"] = 5; }; -- The Tournament of the Twins - Herald of Rivendell
-          [487] = {["ID"] = 1879407705; ["TIER"] = 6; }; -- The Tournament of the Twins - Contender's Frame
-          [488] = {["ID"] = 1879407706; ["TIER"] = 7; }; -- The Tournament of the Twins - Honourable Contender
-          [489] = {["ID"] = 1879407675; }; -- The Tournament of the Twins - The Cloak of Elrohir
-          [490] = {["ID"] = 1879407710; }; -- The Tournament of the Twins - The Cloak of Elladan
-          [491] = {["CAT_ID"] = 242; ["TIER"] = 1; }; -- - Townsfolk of the Eastfold -
-          [492] = {["ID"] = 1879400834; }; -- Kindred with the Townsfolk of the Eastfold Neighbourhoods
-          [493] = {["ID"] = 1879400836; ["TIER"] = 1; }; -- Ally to the Townsfolk of the Eastfold Neighbourhoods
-          [494] = {["ID"] = 1879400832; ["TIER"] = 2; }; -- Friend to the Townsfolk of the Eastfold Neighbourhoods
-          [495] = {["ID"] = 1879400833; ["TIER"] = 3; }; -- Known to the Townsfolk of the Eastfold Neighbourhoods
-          [496] = {["CAT_ID"] = 243; ["TIER"] = 1; }; -- - Townsfolk of the Kingstead -
-          [497] = {["ID"] = 1879400839; }; -- Kindred with the Townsfolk of the Kingstead Neighbourhoods
-          [498] = {["ID"] = 1879400838; ["TIER"] = 1; }; -- Ally to the Townsfolk of the Kingstead Neighbourhoods
-          [499] = {["ID"] = 1879400837; ["TIER"] = 2; }; -- Friend to the Townsfolk of the Kingstead Neighbourhoods
-          [500] = {["ID"] = 1879400835; ["TIER"] = 3; }; -- Known to the Townsfolk of the Kingstead Neighbourhoods
+          [424] = {["CAT_ID"] = 358; }; -- Têtikir
+          [425] = {["ID"] = 1879535387; }; -- Kindred with the Têtikir
+          [426] = {["ID"] = 1879535389; ["TIER"] = 1; }; -- Ally of the Têtikir
+          [427] = {["ID"] = 1879535384; ["TIER"] = 2; }; -- Friend of the Têtikir
+          [428] = {["ID"] = 1879535385; ["TIER"] = 3; }; -- Acquaintance of the Têtikir
+          [429] = {["ID"] = 1879535386; ["TIER"] = 4; }; -- Neutral with the Têtikir
+          [430] = {["CAT_ID"] = 359; }; -- Scouts of Draugardh
+          [431] = {["ID"] = 1879535392; }; -- Respected by the Scouts of Draugardh
+          [432] = {["ID"] = 1879535388; ["TIER"] = 1; }; -- Kindred of the Scouts of Draugardh
+          [433] = {["ID"] = 1879535390; ["TIER"] = 2; }; -- Ally of the Scouts of Draugardh
+          [434] = {["ID"] = 1879535391; ["TIER"] = 3; }; -- Friend of the Scouts of Draugardh
+          [435] = {["ID"] = 1879535393; ["TIER"] = 4; }; -- Acquaintance of the Scouts of Draugardh
+          [436] = {["CAT_ID"] = 360; }; -- Khemozêl Clan
+          [437] = {["ID"] = 1879535395; }; -- Kindred with the Khemozêl Clan
+          [438] = {["ID"] = 1879535396; ["TIER"] = 1; }; -- Ally of the Khemozêl Clan
+          [439] = {["ID"] = 1879535397; ["TIER"] = 2; }; -- Friend of the Khemozêl Clan
+          [440] = {["ID"] = 1879535398; ["TIER"] = 3; }; -- Acquaintance of the Khemozêl Clan
+          [441] = {["ID"] = 1879535394; ["TIER"] = 4; }; -- Neutral with the Khemozêl Clan
+          [442] = {["CAT_ID"] = 306; }; -- - Crafting Events -
+          [443] = {["CAT_ID"] = 289; ["TIER"] = 1; }; -- - The Combe Forester Event -
+          [444] = {["ID"] = 1879467122; ["TIER"] = 1; }; -- Is a Lumberjack
+          [445] = {["ID"] = 1879467125; ["TIER"] = 1; }; -- Sleep at Night
+          [446] = {["ID"] = 1879467127; ["TIER"] = 1; }; -- Eats Their Bread
+          [447] = {["ID"] = 1879467133; ["TIER"] = 1; }; -- Hangs in Taverns
+          [448] = {["ID"] = 1879467139; ["TIER"] = 1; }; -- Hacks All Day
+          [449] = {["ID"] = 1879467142; ["TIER"] = 1; }; -- Drinks Their Bread
+          [450] = {["ID"] = 1879467151; ["TIER"] = 1; }; -- Cuts Down Trees
+          [451] = {["ID"] = 1879467152; ["TIER"] = 1; }; -- Feels Strong
+          [452] = {["ID"] = 1879467129; ["TIER"] = 1; }; -- The Competitive Forester - Tier V
+          [453] = {["ID"] = 1879467126; ["TIER"] = 2; }; -- The Competitive Forester - Tier IV
+          [454] = {["ID"] = 1879467145; ["TIER"] = 3; }; -- The Competitive Forester - Tier III
+          [455] = {["ID"] = 1879467140; ["TIER"] = 4; }; -- The Competitive Forester - Tier II
+          [456] = {["ID"] = 1879467149; ["TIER"] = 5; }; -- The Competitive Forester - Tier I
+          [457] = {["CAT_ID"] = 307; ["TIER"] = 1; }; -- - The Hard Tack Crafting Event -
+          [458] = {["ID"] = 1879489238; ["TIER"] = 1; }; -- Clod
+          [459] = {["ID"] = 1879489234; ["TIER"] = 2; }; -- Bean-spiller
+          [460] = {["ID"] = 1879489242; ["TIER"] = 3; }; -- Party Foul
+          [461] = {["ID"] = 1879489251; ["TIER"] = 1; }; -- Failure to Fire the Forge
+          [462] = {["ID"] = 1879489254; ["TIER"] = 2; }; -- The Lummox
+          [463] = {["ID"] = 1879489259; ["TIER"] = 3; }; -- Often Clumsy
+          [464] = {["ID"] = 1879489269; ["TIER"] = 1; }; -- The Competitive Cook - Tier V
+          [465] = {["ID"] = 1879489267; ["TIER"] = 2; }; -- The Competitive Cook - Tier IV
+          [466] = {["ID"] = 1879489265; ["TIER"] = 3; }; -- The Competitive Cook - Tier III
+          [467] = {["ID"] = 1879489264; ["TIER"] = 4; }; -- The Competitive Cook - Tier II
+          [468] = {["ID"] = 1879489263; ["TIER"] = 5; }; -- The Competitive Cook - Tier I
+          [469] = {["ID"] = 1879489266; ["TIER"] = 1; }; -- The Competitive Prospector - Tier V
+          [470] = {["ID"] = 1879489268; ["TIER"] = 2; }; -- The Competitive Prospector - Tier IV
+          [471] = {["ID"] = 1879489270; ["TIER"] = 3; }; -- The Competitive Prospector - Tier III
+          [472] = {["ID"] = 1879489271; ["TIER"] = 4; }; -- The Competitive Prospector - Tier II
+          [473] = {["ID"] = 1879489262; ["TIER"] = 5; }; -- The Competitive Prospector - Tier I
+          [474] = {["CAT_ID"] = 305; }; -- - Veil of the Nine -
+          [475] = {["ID"] = 1879489366; }; -- Defeat each of the Nine
+          [476] = {["ID"] = 1879487903; ["TIER"] = 1; }; -- Defeat the Grim Southron
+          [477] = {["ID"] = 1879487978; ["TIER"] = 1; }; -- Defeat the Forsaken Reaver
+          [478] = {["ID"] = 1879487977; ["TIER"] = 1; }; -- Defeat the Gloom of Nurn
+          [479] = {["ID"] = 1879487976; ["TIER"] = 1; }; -- Defeat the Black Blade of Lebennin
+          [480] = {["ID"] = 1879487975; ["TIER"] = 1; }; -- Defeat the Bane of Rhûn
+          [481] = {["ID"] = 1879487974; ["TIER"] = 1; }; -- Defeat the High Sorcerer of Harad
+          [482] = {["ID"] = 1879487973; ["TIER"] = 1; }; -- Defeat the Woe of Khand
+          [483] = {["ID"] = 1879487972; ["TIER"] = 1; }; -- Defeat the Cursed Rider
+          [484] = {["ID"] = 1879487969; ["TIER"] = 1; }; -- Defeat the Witch-king
+          [485] = {["CAT_ID"] = 344; }; -- - Veil of the Nine - Baubles -
+          [486] = {["ID"] = 1879525239; }; -- Earned Bauble - Effigy of the Grim Southron
+          [487] = {["ID"] = 1879525244; }; -- Earned Bauble - Effigy of the Forsaken Reaver
+          [488] = {["ID"] = 1879525245; }; -- Earned Bauble - Effigy of the Gloom of Nurn
+          [489] = {["ID"] = 1879525246; }; -- Earned Bauble - Effigy of the Black Blade of Lebennin
+          [490] = {["ID"] = 1879525247; }; -- Earned Bauble - Effigy of the Bane of Rhûn
+          [491] = {["ID"] = 1879525240; }; -- Earned Bauble - Effigy of the High Sorcerer of Harad
+          [492] = {["ID"] = 1879525241; }; -- Earned Bauble - Effigy of the Woe of Khand
+          [493] = {["ID"] = 1879525242; }; -- Earned Bauble - Effigy of the Cursed Rider
+          [494] = {["ID"] = 1879525243; }; -- Earned Bauble - Effigy of the Witch-king
+          [495] = {["ID"] = 1879531432; }; -- Earned Decoration - Nazgûl Riders
+          [496] = {["ID"] = 1879531433; }; -- Earned Decoration - Nazgûl Ring
+          [497] = {["CAT_ID"] = 240; }; -- Not Actively Achievable
+          [498] = {["CAT_ID"] = 241; ["TIER"] = 1; }; -- - The Tournament of the Twins -
+          [499] = {["ID"] = 1879407709; }; -- The Tournament of the Twins - Exalted Champion of Rivendell
+          [500] = {["ID"] = 1879407711; ["TIER"] = 1; }; -- The Tournament of the Twins - Champion of Rivendell
+          [501] = {["ID"] = 1879407713; ["TIER"] = 2; }; -- The Tournament of the Twins - Hero's Frame
+          [502] = {["ID"] = 1879407714; ["TIER"] = 3; }; -- The Tournament of the Twins - Favoured of Elrond
+          [503] = {["ID"] = 1879407719; ["TIER"] = 4; }; -- The Tournament of the Twins - Gladiator's Frame
+          [504] = {["ID"] = 1879407720; ["TIER"] = 5; }; -- The Tournament of the Twins - Herald of Rivendell
+          [505] = {["ID"] = 1879407705; ["TIER"] = 6; }; -- The Tournament of the Twins - Contender's Frame
+          [506] = {["ID"] = 1879407706; ["TIER"] = 7; }; -- The Tournament of the Twins - Honourable Contender
+          [507] = {["ID"] = 1879407675; }; -- The Tournament of the Twins - The Cloak of Elrohir
+          [508] = {["ID"] = 1879407710; }; -- The Tournament of the Twins - The Cloak of Elladan
+          [509] = {["CAT_ID"] = 242; ["TIER"] = 1; }; -- - Townsfolk of the Eastfold -
+          [510] = {["ID"] = 1879400834; }; -- Kindred with the Townsfolk of the Eastfold Neighbourhoods
+          [511] = {["ID"] = 1879400836; ["TIER"] = 1; }; -- Ally to the Townsfolk of the Eastfold Neighbourhoods
+          [512] = {["ID"] = 1879400832; ["TIER"] = 2; }; -- Friend to the Townsfolk of the Eastfold Neighbourhoods
+          [513] = {["ID"] = 1879400833; ["TIER"] = 3; }; -- Known to the Townsfolk of the Eastfold Neighbourhoods
+          [514] = {["CAT_ID"] = 243; ["TIER"] = 1; }; -- - Townsfolk of the Kingstead -
+          [515] = {["ID"] = 1879400839; }; -- Kindred with the Townsfolk of the Kingstead Neighbourhoods
+          [516] = {["ID"] = 1879400838; ["TIER"] = 1; }; -- Ally to the Townsfolk of the Kingstead Neighbourhoods
+          [517] = {["ID"] = 1879400837; ["TIER"] = 2; }; -- Friend to the Townsfolk of the Kingstead Neighbourhoods
+          [518] = {["ID"] = 1879400835; ["TIER"] = 3; }; -- Known to the Townsfolk of the Kingstead Neighbourhoods
         };
         -- Allegiances
         [CRE_ALLEGIANCES] = {
@@ -5053,6 +5106,91 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
            [36] = {["ID"] = 1879396725; }; -- The Lost Lore of the Morgul Vale and Mordor Besieged
            [37] = {["ID"] = 1879394421; }; -- The Nine
            [38] = {["ID"] = 1879398819; }; -- Claiming The Dead City
+        };
+        [M_DRAUGARDH] = {
+            [1] = {["ID"] = 1879530541; }; -- Rejuvenator of Draugardh
+            [2] = {["CAT_ID"] = 354; ["TIER"] = 1; }; -- Heledhris
+            [3] = {["ID"] = 1879530517; ["TIER"] = 1; }; -- Renewer of Heledhris
+            [4] = {["ID"] = 1879530535; ["TIER"] = 2; }; -- Exploring Heledhris
+            [5] = {["ID"] = 1879530544; ["TIER"] = 3; }; -- Scouting Heledhris
+            [6] = {["ID"] = 1879530506; ["TIER"] = 3; }; -- New Threats in Heledhris
+            [7] = {["ID"] = 1879530505; ["TIER"] = 3; }; -- Treasure-seeker of Heledhris
+            [8] = {["ID"] = 1879530542; ["TIER"] = 2; }; -- Slayer of Heledhris
+            [9] = {["ID"] = 1879530313; ["TIER"] = 3; }; -- Abomination-bane of Heledhris (Advanced)
+           [10] = {["ID"] = 1879530308; ["TIER"] = 4; }; -- Abomination-bane of Heledhris
+           [11] = {["ID"] = 1879530316; ["TIER"] = 3; }; -- Draugrim-slayer of Heledhris (Advanced)
+           [12] = {["ID"] = 1879530293; ["TIER"] = 4; }; -- Draugrim-slayer of Heledhris
+           [13] = {["ID"] = 1879530294; ["TIER"] = 3; }; -- Fire-bane of Heledhris (Advanced)
+           [14] = {["ID"] = 1879530317; ["TIER"] = 4; }; -- Fire-bane of Heledhris
+           [15] = {["ID"] = 1879530298; ["TIER"] = 3; }; -- Khûrz-hai Bane of Heledhris (Advanced)
+           [16] = {["ID"] = 1879530303; ["TIER"] = 4; }; -- Khûrz-hai Bane of Heledhris
+           [17] = {["ID"] = 1879530307; ["TIER"] = 3; }; -- Olog-hai Slayer of Heledhris (Advanced)
+           [18] = {["ID"] = 1879530300; ["TIER"] = 4; }; -- Olog-hai Slayer of Heledhris
+           [19] = {["ID"] = 1879530292; ["TIER"] = 3; }; -- Wolf-bane of Heledhris (Advanced)
+           [20] = {["ID"] = 1879530295; ["TIER"] = 4; }; -- Wolf-bane of Heledhris
+           [21] = {["ID"] = 1879530299; ["TIER"] = 3; }; -- Wood-troll Slayer of Heledhris (Advanced)
+           [22] = {["ID"] = 1879530301; ["TIER"] = 4; }; -- Wood-troll Slayer of Heledhris
+           [23] = {["ID"] = 1879530543; ["TIER"] = 2; }; -- Tales of Heledhris
+           [24] = {["CAT_ID"] = 355; ["TIER"] = 1; }; -- Parth Rhavas
+           [25] = {["ID"] = 1879530509; ["TIER"] = 1; }; -- Rejuvenator of Parth Rhavas
+           [26] = {["ID"] = 1879530516; ["TIER"] = 2; }; -- Exploring Parth Rhavas
+           [27] = {["ID"] = 1879530537; ["TIER"] = 3; }; -- Scouting Parth Rhavas
+           [28] = {["ID"] = 1879530525; ["TIER"] = 3; }; -- Dangers in Parth Rhavas
+           [29] = {["ID"] = 1879530530; ["TIER"] = 3; }; -- Treasure-seeker of Parth Rhavas
+           [30] = {["ID"] = 1879530507; ["TIER"] = 2; }; -- Slayer of Parth Rhavas
+           [31] = {["ID"] = 1879530296; ["TIER"] = 3; }; -- Búrzukh-slayer of Parth Rhavas (Advanced)
+           [32] = {["ID"] = 1879530297; ["TIER"] = 4; }; -- Búrzukh-slayer of Parth Rhavas
+           [33] = {["ID"] = 1879530306; ["TIER"] = 3; }; -- Draugrim-slayer of Parth Rhavas (Advanced)
+           [34] = {["ID"] = 1879530304; ["TIER"] = 4; }; -- Draugrim-slayer of Parth Rhavas
+           [35] = {["ID"] = 1879530314; ["TIER"] = 3; }; -- Boar-bane of Parth Rhavas (Advanced)
+           [36] = {["ID"] = 1879530310; ["TIER"] = 4; }; -- Boar-bane of Parth Rhavas
+           [37] = {["ID"] = 1879530318; ["TIER"] = 3; }; -- Khashkhilar-bane of Parth Rhavas (Advanced)
+           [38] = {["ID"] = 1879530311; ["TIER"] = 4; }; -- Khashkhilar-bane of Parth Rhavas
+           [39] = {["ID"] = 1879530315; ["TIER"] = 3; }; -- Spirit-slayer of Parth Rhavas (Advanced)
+           [40] = {["ID"] = 1879530319; ["TIER"] = 4; }; -- Spirit-slayer of Parth Rhavas
+           [41] = {["ID"] = 1879530309; ["TIER"] = 3; }; -- Wolf-bane of Parth Rhavas (Advanced)
+           [42] = {["ID"] = 1879530312; ["TIER"] = 4; }; -- Wolf-bane of Parth Rhavas
+           [43] = {["ID"] = 1879530528; ["TIER"] = 2; }; -- Tales of Parth Rhavas
+           [44] = {["CAT_ID"] = 356; ["TIER"] = 1; }; -- Nan Ogol
+           [45] = {["ID"] = 1879530514; ["TIER"] = 1; }; -- Renewer of Nan Ogol
+           [46] = {["ID"] = 1879530531; ["TIER"] = 2; }; -- Explorer of Nan Ogol
+           [47] = {["ID"] = 1879530539; ["TIER"] = 3; }; -- Reclaiming Nan Ogol
+           [48] = {["ID"] = 1879530518; ["TIER"] = 3; }; -- New Threats in Nan Ogol
+           [49] = {["ID"] = 1879530512; ["TIER"] = 3; }; -- Treasure-seeker of Nan Ogol
+           [50] = {["ID"] = 1879530520; ["TIER"] = 2; }; -- Slayer of Nan Ogol
+           [51] = {["ID"] = 1879530442; ["TIER"] = 3; }; -- Mire-maggot Slayer of Nan Ogol (Advanced)
+           [52] = {["ID"] = 1879530444; ["TIER"] = 4; }; -- Mire-maggot Slayer of Nan Ogol
+           [53] = {["ID"] = 1879530434; ["TIER"] = 3; }; -- Gaurhoth-bane of Nan Ogol (Advanced)
+           [54] = {["ID"] = 1879530436; ["TIER"] = 4; }; -- Gaurhoth-bane of Nan Ogol
+           [55] = {["ID"] = 1879530443; ["TIER"] = 3; }; -- Gnawlock-slayer of Nan Ogol (Advanced)
+           [56] = {["ID"] = 1879530441; ["TIER"] = 4; }; -- Gnawlock-slayer of Nan Ogol
+           [57] = {["ID"] = 1879530439; ["TIER"] = 3; }; -- Khashkhilar-bane of Nan Ogol (Advanced)
+           [58] = {["ID"] = 1879530437; ["TIER"] = 4; }; -- Khashkhilar-bane of Nan Ogol
+           [59] = {["ID"] = 1879530302; ["TIER"] = 3; }; -- Khûrz-hai Bane of Nan Ogol (Advanced)
+           [60] = {["ID"] = 1879530305; ["TIER"] = 4; }; -- Khûrz-hai Bane of Nan Ogol
+           [61] = {["ID"] = 1879530433; ["TIER"] = 3; }; -- Skúthuk-slayer of Nan Ogol (Advanced)
+           [62] = {["ID"] = 1879530445; ["TIER"] = 4; }; -- Skúthuk-slayer of Nan Ogol
+           [63] = {["ID"] = 1879530438; ["TIER"] = 3; }; -- Wolf-bane of Nan Ogol (Advanced)
+           [64] = {["ID"] = 1879530440; ["TIER"] = 4; }; -- Wolf-bane of Nan Ogol
+           [65] = {["ID"] = 1879530515; ["TIER"] = 2; }; -- Tales of Nan Ogol
+           [66] = {["CAT_ID"] = 357; }; -- Draugardh
+           [67] = {["ID"] = 1879530538; }; -- Explorer of Draugardh
+           [68] = {["ID"] = 1879530526; }; -- Treasure-seeker of Draugardh
+           [69] = {["ID"] = 1879530540; }; -- Slayer of Draugardh
+           [70] = {["ID"] = 1879530536; }; -- Draugrim-bane of Draugardh
+           [71] = {["ID"] = 1879530435; }; -- Gaurhoth-bane of Nan Ogol (Ultimate)
+           [72] = {["ID"] = 1879530532; }; -- Khashkhilar-bane of Draugardh
+           [73] = {["ID"] = 1879530519; }; -- Khûrz-hai Killer of Draugardh
+           [74] = {["ID"] = 1879530522; }; -- Wolf-bane of Draugardh
+           [75] = {["ID"] = 1879530521; }; -- Tales of Draugardh
+           [76] = {["ID"] = 1879530508; }; -- Defender of Heledhris
+           [77] = {["ID"] = 1879530533; }; -- Defender of Parth Rhavas
+           [78] = {["ID"] = 1879530534; }; -- Defender of Nan Ogol
+           [79] = {["ID"] = 1879530529; }; -- Hunter of Draugardh
+           [80] = {["ID"] = 1879530523; ["TIER"] = 1; }; -- Hunter of Heledhris
+           [81] = {["ID"] = 1879530511; ["TIER"] = 1; }; -- Hunter of Parth Rhavas
+           [82] = {["ID"] = 1879530504; ["TIER"] = 1; }; -- Hunter of Nan Ogol
+
         };
     };
     -- Haradwaith

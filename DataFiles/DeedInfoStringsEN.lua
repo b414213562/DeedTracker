@@ -146,6 +146,7 @@ _DEED_LOG_PAGE_TAB_NAMES = {
     I_CORSAIRS_OF_UMBAR_STR = "Corsairs of Umbar";
     I_THE_LEGACY_OF_MORGOTH_STR = "The Legacy of Morgoth";
     I_KINGDOMS_OF_HARAD_STR = "Kingdoms of Harad";
+    I_DRAUGARDH_STR = "Draugardh";
 
     -- Hobbies
     H_FISHING_STR = "Fishing";
@@ -210,6 +211,7 @@ _DEED_LOG_PAGE_TAB_NAMES = {
     -- Mordor
     M_GORGOROTH_STR = "Gorgoroth";
     M_IMLAD_MORGUL_STR = "Imlad Morgul";
+    M_DRAUGARDH_STR = "Draugardh";
 
     -- Haradwaith
     H_THE_SHIELD_ISLES_STR = "The Shield Isles";

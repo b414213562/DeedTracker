@@ -138,6 +138,7 @@ _DEED_LOG_PAGE_TAB_NAMES = {
     I_CORSAIRS_OF_UMBAR_STR = "Корсары Умбара";
     I_THE_LEGACY_OF_MORGOTH_STR = "Наследие Моргота";
     I_KINGDOMS_OF_HARAD_STR = "Харадские королевства";
+    I_DRAUGARDH_STR = "Драугард";
 
     -- Hobbies
     H_FISHING_STR = "Рыбалка";
@@ -202,6 +203,7 @@ _DEED_LOG_PAGE_TAB_NAMES = {
     -- Mordor
     M_GORGOROTH_STR = "Горгорот";
     M_IMLAD_MORGUL_STR = "Имлад Моргул";
+    M_DRAUGARDH_STR = "Драугард";
 
     -- Haradwaith
     H_THE_SHIELD_ISLES_STR = "Острова Щита";

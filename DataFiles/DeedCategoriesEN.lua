@@ -236,6 +236,7 @@ _DEED_CATEGORIES = {
 [166] = { ["NAME"] = "Epic - Volume V: The Peace of Middle-earth"; };
 [167] = { ["NAME"] = "Epic - The Black Book of Mordor"; };
 [168] = { ["NAME"] = "After the War"; };
+[361] = { ["NAME"] = "The Wolves of Mordor"; };
 [169] = { ["NAME"] = "Miscellaneous"; };
 [170] = { ["NAME"] = "Not Actively Achievable"; };
 [286] = { ["NAME"] = "Valar - 140"; };
@@ -322,6 +323,9 @@ _DEED_CATEGORIES = {
 [325] = { ["NAME"] = "The City of Zajâna"; };
 [331] = { ["NAME"] = "Hamât Renewed"; };
 [332] = { ["NAME"] = "Hunter's Guild of Mûr Ghala"; };
+[358] = { ["NAME"] = "Têtikir"; };
+[359] = { ["NAME"] = "Scouts of Draugardh"; };
+[360] = { ["NAME"] = "Khemozêl Clan"; };
 [240] = { ["NAME"] = "Not Actively Achievable"; };
 [241] = { ["NAME"] = "- The Tournament of the Twins -"; };
 [242] = { ["NAME"] = "- Townsfolk of the Eastfold -"; };
@@ -389,6 +393,11 @@ _DEED_CATEGORIES = {
 [274] = { ["NAME"] = "Talath Úrui"; };
 [275] = { ["NAME"] = "Agarnaith"; };
 [276] = { ["NAME"] = "Gorgoroth"; };
+-- Mordor / Draugardh
+[354] = { ["NAME"] = "Heledhris"; };
+[355] = { ["NAME"] = "Parth Rhavas"; };
+[356] = { ["NAME"] = "Nan Ogol"; };
+[357] = { ["NAME"] = "Draugardh"; };
 -- Haradwaith
 [299] = { ["NAME"] = "The Depths of Mâkhda Khorbo"; };
 [304] = { ["NAME"] = "Umbar-môkh"; };
@@ -400,4 +409,4 @@ _DEED_CATEGORIES = {
 [343] = { ["TIER"] = 0; ["NAME"] = "Hatokáli Fells"; };
 };
 
--- Last used: 353
+-- Last used: 361
