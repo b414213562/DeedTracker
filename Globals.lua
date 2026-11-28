@@ -45,9 +45,6 @@ Verdana12 = Turbine.UI.Lotro.Font.Verdana12;
 Verdana14 = Turbine.UI.Lotro.Font.Verdana14;
 Verdana16 = Turbine.UI.Lotro.Font.Verdana16;
 
-KEY_ACTION_TOGGLE_HUD = 0x100000B3; -- F12
-KEY_ESCAPE            = 0x00000091; -- Escape
-
 NEW_DEED_COLOR = Turbine.UI.Color(0,0,0.2);
 DEED_HIGHLIGHT_COLOR = Turbine.UI.Color(0.48, 0.32, 0.10);
 

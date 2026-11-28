@@ -645,7 +645,7 @@ function DeedTrackerWin:RegisterMainWindowEvents()
     self:SetWantsKeyEvents(true);
 
     self.KeyDown = function (sender,args)
-        if args.Action == KEY_ACTION_TOGGLE_HUD then -- handles F12 button
+        if args.Action == Turbine.UI.Lotro.Action.UI_Toggle then -- handles the (by default) F12 button
             if SETTINGS.IS_HUD_TOGGLED_ON == false then
                 self:SetVisible(SETTINGS.MAINWIN.VISIBLE);
                 SETTINGS.IS_HUD_TOGGLED_ON = true;
@@ -656,7 +656,7 @@ function DeedTrackerWin:RegisterMainWindowEvents()
             CompletionWindow.GetInstance():ToggleHud(SETTINGS.IS_HUD_TOGGLED_ON);
         end
 
-        if args.Action == KEY_ESCAPE then -- handles Esc button
+        if args.Action == Turbine.UI.Lotro.Action.Escape then -- handles Esc button
             if self:IsVisible() == true then
                 SETTINGS.MAINWIN.VISIBLE = false;
                 self:SetVisible(false);
