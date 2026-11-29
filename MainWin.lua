@@ -1034,6 +1034,9 @@ function DeedTrackerWin:RefreshDeedView(CHARACTER)
         -- Get all of the deeds on the tab
         for j=1, GetPageTabDeedCount(self.selectedTab, i) do
             local currentDeed = GetDeedOrCategory(self.selectedTab, i, j);
+            if (currentDeed == nil) then
+                Debug("Failed to lookup deed i/j/k " .. self.selectedTab .. "/" .. i .. "/" .. j);
+            end
             local deedName = currentDeed.NAME;
 
             local deedSkipInfo = GetDeedSkipInfo(CHARACTER, currentDeed);
