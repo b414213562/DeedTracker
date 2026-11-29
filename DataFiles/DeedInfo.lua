@@ -2576,7 +2576,7 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
            [41] = {["ID"] = 1879464037; }; -- The Song of Waves and Wind
            [42] = {["ID"] = 1879482570; }; -- A Letter From Caebar
            [43] = {["ID"] = 1879482571; }; -- A Letter From Caebar
-           [44] = {}; -- The Wolves of Mordor
+           [44] = {["CAT_ID"] = 361; }; -- Wolves of Mordor
            [45] = {["ID"] = 1879534374; }; -- A Message from Ranger Orthonn
            [46] = {["ID"] = 1879534373; }; -- ...and the Verses of Victory
            [47] = {["CAT_ID"] = 169; }; -- Miscellaneous
