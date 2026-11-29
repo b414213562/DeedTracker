@@ -55,6 +55,9 @@ _FACTIONS = {
     [1879506206] = "City of Zajâna";
     [1879506212] = "Kintai of Sul Madásh";
     [1879508769] = "Hamât Renewed";
+    [1879527303] = "Scouts of Draugardh";
+    [1879527304] = "Khemozêl Clan";
+    [1879527306] = "Têtikir";
 };
 _CLASSES = {
      [23] = "Guardian";
