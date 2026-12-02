@@ -39,7 +39,7 @@ _DEED_LOG_PAGE_TABS = {
         [I_CORSAIRS_OF_UMBAR] = "I_CORSAIRS_OF_UMBAR_STR";
         [I_THE_LEGACY_OF_MORGOTH] = "I_THE_LEGACY_OF_MORGOTH_STR";
         [I_KINGDOMS_OF_HARAD] = "I_KINGDOMS_OF_HARAD_STR";
-        [I_DRAUGARDH] = "I_DRAUGARDH_STR";
+--        [I_DRAUGARDH] = "I_DRAUGARDH_STR"; -- Commented out until release of instances.
     };
     [HOBBIES] = {
         -- Hobbies
@@ -1285,37 +1285,6 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
            [36] = {["ID"] = 1879520129; }; -- The Folly of Nagakhêdi -- Leading the Charge
            [37] = {["ID"] = 1879520127; }; -- The Folly of Nagakhêdi -- Original Challenger
            [38] = {["ID"] = 1879528304; }; -- Pagru-kirít, The Garden of Corpses -- Tier 3 -- Leading the Charge
-        };
-        -- Draugardh
-        [I_DRAUGARDH] = {
-            [1] = {["ID"] = 1879530451; }; -- DNT Instance Meta
-            [2] = {["ID"] = 1879530450; ["TIER"] = 1; }; -- DNT - 3-man Meta
-            [3] = {["ID"] = 1879530424; ["TIER"] = 2; }; -- Sutun Baka: Hunter or Hunted -- Tier 1
-            [4] = {["ID"] = 1879530425; ["TIER"] = 2; }; -- Sutun Baka: Hunter or Hunted -- Tier 2
-            [5] = {["ID"] = 1879530423; ["TIER"] = 2; }; -- Sutun Baka: Hunter or Hunted -- Tier 3
-            [6] = {["ID"] = 1879530446; ["TIER"] = 2; }; -- Sutun Baka: Hunter or Hunted - Hunting Gaurhoth and Draugrim
-            [7] = {["ID"] = 1879530455; ["TIER"] = 1; }; -- Vanquisher of Ancothrond, the Fang-fort
-            [8] = {["ID"] = 1879530430; ["TIER"] = 2; }; -- Ancothrond, the Fang-fort -- Tier 1
-            [9] = {["ID"] = 1879530428; ["TIER"] = 2; }; -- Ancothrond, the Fang-fort -- Tier 2
-           [10] = {["ID"] = 1879530429; ["TIER"] = 2; }; -- Ancothrond, the Fang-fort -- Tier 3
-           [11] = {["ID"] = 1879530447; ["TIER"] = 2; }; -- Ancothrond, the Fang-fort - The Flesh Menagerie
-           [12] = {["ID"] = 1879530454; ["TIER"] = 1; }; -- Vanquisher of Ost Morthil, the Black Thorn
-           [13] = {["ID"] = 1879530431; ["TIER"] = 2; }; -- Ost Morthil, the Black Thorn -- Tier 1
-           [14] = {["ID"] = 1879530427; ["TIER"] = 2; }; -- Ost Morthil, the Black Thorn -- Tier 2
-           [15] = {["ID"] = 1879530426; ["TIER"] = 2; }; -- Ost Morthil, the Black Thorn -- Tier 3
-           [16] = {["ID"] = 1879530453; ["TIER"] = 2; }; -- Ost Morthil, the Black Thorn - Eye Pokers
-           [17] = {["ID"] = 1879529898; ["TIER"] = 1; }; -- Deeds of Bâr Guruthos, the Houses of Fear
-           [18] = {["ID"] = 1879529895; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear - Tier 1
-           [19] = {["ID"] = 1879529896; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear - Tier 2
-           [20] = {["ID"] = 1879529894; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear - Tier 3
-           [21] = {["ID"] = 1879530416; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear -- Were-creatures
-           [22] = {["ID"] = 1879529900; ["TIER"] = 2; }; -- Bâr Guruthos, the Houses of Fear -- Elugor's Challenge
-           [23] = {["CAT_ID"] = 282; }; -- Not Actively Achievable
-           [24] = {["ID"] = 1879530452; }; -- Sutun Baka: Hunter or Hunted -- Tier 3 -- Leading the Charge
-           [25] = {["ID"] = 1879530448; }; -- Ancothrond, the Fang-fort -- Tier 3 -- Leading the Charge
-           [26] = {["ID"] = 1879530449; }; -- Ost Morthil, the Black Thorn -- Tier 3 -- Leading the Charge
-           [27] = {["ID"] = 1879529897; }; -- Bâr Guruthos, the Houses of Fear -- Leading the Charge
-           [28] = {["ID"] = 1879529899; }; -- Bâr Guruthos, the Houses of Fear -- Original Challenger
         };
     };
     -- Hobbies
