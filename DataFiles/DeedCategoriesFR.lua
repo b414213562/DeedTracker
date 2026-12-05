@@ -221,6 +221,7 @@ _DEED_CATEGORIES = {
 [152] = { ["LEGENDARY"] = true; ["NAME"] = "Legendary Server Deeds"; };
 [153] = { ["NAME"] = "Not Actively Achievable"; };
 [154] = { ["NAME"] = "- Account Anniversary -"; };
+[353] = { ["NAME"] = "- Account Anniversary -"; };
 [155] = { ["NAME"] = "- Festivals -"; };
 [156] = { ["NAME"] = "- Miscellaneous -"; };
 [157] = { ["NAME"] = "- Book 14 / Eregion pre-release, 2008 -"; };
@@ -236,6 +237,7 @@ _DEED_CATEGORIES = {
 [166] = { ["NAME"] = "Epic - Volume V: The Peace of Middle-earth"; };
 [167] = { ["NAME"] = "Epic - The Black Book of Mordor"; };
 [168] = { ["NAME"] = "After the War"; };
+[361] = { ["NAME"] = "Les Loups du Mordor"; };
 [169] = { ["NAME"] = "Miscellaneous"; };
 [170] = { ["NAME"] = "Not Actively Achievable"; };
 [286] = { ["NAME"] = "Valar - 140"; };
@@ -322,6 +324,9 @@ _DEED_CATEGORIES = {
 [325] = { ["NAME"] = "Cité de Zajâna"; };
 [331] = { ["NAME"] = "Nouveau Hamât"; };
 [332] = { ["NAME"] = "Guilde des Chasseurs de Mûr Ghala"; };
+[358] = { ["NAME"] = "Têtikir"; };
+[359] = { ["NAME"] = "Scouts of Draugardh"; };
+[360] = { ["NAME"] = "Khemozêl Clan"; };
 [240] = { ["NAME"] = "Not Actively Achievable"; };
 [241] = { ["NAME"] = "- Le tournoi des jumeaux -"; };
 [242] = { ["NAME"] = "- Townsfolk of the Eastfold -"; };
@@ -389,6 +394,11 @@ _DEED_CATEGORIES = {
 [274] = { ["NAME"] = "Talath Úrui"; };
 [275] = { ["NAME"] = "Agarnaith"; };
 [276] = { ["NAME"] = "Gorgoroth"; };
+-- Mordor / Draugardh
+[354] = { ["TIER"] = 1; ["NAME"] = "Heledhris"; };
+[355] = { ["TIER"] = 1; ["NAME"] = "Parth Rhavas"; };
+[356] = { ["TIER"] = 1; ["NAME"] = "Nan Ogol"; };
+[357] = { ["NAME"] = "Draugardh"; };
 -- Haradwaith
 [299] = { ["NAME"] = "The Depths of Mâkhda Khorbo" };
 [304] = { ["NAME"] = "Umbar-môkh"; };

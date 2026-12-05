@@ -221,6 +221,7 @@ _DEED_CATEGORIES = {
 [152] = { ["LEGENDARY"] = true; ["NAME"] = "Servidores Legendarios"; };
 [153] = { ["NAME"] = "No alcanzable activamente"; };
 [154] = { ["NAME"] = "- Aniversario de la cuenta. -"; };
+[353] = { ["NAME"] = "- Account Anniversary -"; };
 [155] = { ["NAME"] = "- Festivales -"; };
 [156] = { ["NAME"] = "- Misceláneas -"; };
 [157] = { ["NAME"] = "- Libro 14 / Eregion prelanzamiento, 2008 -"; };
@@ -236,6 +237,7 @@ _DEED_CATEGORIES = {
 [166] = { ["NAME"] = "Épica - Volumen V: La paz en la Tierra Media"; };
 [167] = { ["NAME"] = "Épica - El Libro Negro de Mordor"; };
 [168] = { ["NAME"] = "Después de la guerra"; };
+[361] = { ["NAME"] = "Lobos de Mordor"; };
 [169] = { ["NAME"] = "Misceláneas"; };
 [170] = { ["NAME"] = "No alcanzable activamente"; };
 [286] = { ["NAME"] = "Valar - 140"; };
@@ -322,6 +324,9 @@ _DEED_CATEGORIES = {
 [325] = { ["NAME"] = "Ciudad de Zajâna"; };
 [331] = { ["NAME"] = "Hamât renovado"; };
 [332] = { ["NAME"] = "Gremio de Cazadores de Mûr Ghala"; };
+[358] = { ["NAME"] = "Têtikir"; };
+[359] = { ["NAME"] = "Scouts of Draugardh"; };
+[360] = { ["NAME"] = "Khemozêl Clan"; };
 [240] = { ["NAME"] = "No alcanzable activamente"; };
 [241] = { ["NAME"] = "- El torneo de los gemelos -"; };
 [242] = { ["NAME"] = "- Habitantes del Folde Este -"; };
@@ -389,6 +394,11 @@ _DEED_CATEGORIES = {
 [274] = { ["NAME"] = "Talath Úrui"; };
 [275] = { ["NAME"] = "Agarnaith"; };
 [276] = { ["NAME"] = "Gorgoroth"; };
+-- Mordor / Draugardh
+[354] = { ["TIER"] = 1; ["NAME"] = "Heledhris"; };
+[355] = { ["TIER"] = 1; ["NAME"] = "Parth Rhavas"; };
+[356] = { ["TIER"] = 1; ["NAME"] = "Nan Ogol"; };
+[357] = { ["NAME"] = "Draugardh"; };
 -- Haradwaith
 [299] = { ["NAME"] = "The Depths of Mâkhda Khorbo"; };
 [304] = { ["NAME"] = "Umbar-môkh"; };
@@ -400,4 +410,3 @@ _DEED_CATEGORIES = {
 [343] = { ["TIER"] = 0; ["NAME"] = "Hatokáli Fells"; };
 };
 
--- Last used: 349
