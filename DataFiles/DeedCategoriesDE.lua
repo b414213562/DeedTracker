@@ -187,6 +187,8 @@ _DEED_CATEGORIES = {
 [330] = { ["NAME"] = "- Saison 5: Geister -"; };
 [342] = { ["NAME"] = "- Saison 6: Rivalen -"; };
 [349] = { ["NAME"] = "- Saison 7: Zerstörung -"; };
+[352] = { ["NAME"] = "- Season 8: Erneuten Aggression -"; };
+[362] = { ["NAME"] = "- Season 9: Anguish -"; };
 -- Class
 [318] = { ["NA"] = 2; ["NAME"] = " - Jäger - " };
 [317] = { ["NA"] = 2; ["NAME"] = " - Runenbewahrer - " };

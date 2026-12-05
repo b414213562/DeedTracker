@@ -188,6 +188,7 @@ _DEED_CATEGORIES = {
 [342] = { ["NAME"] = "- Season 6: Rivals -"; };
 [349] = { ["NAME"] = "- Season 7: Destruction -"; };
 [352] = { ["NAME"] = "- Season 8: Renewed Aggression -"; };
+[362] = { ["NAME"] = "- Season 9: Anguish -"; };
 -- Class
 [318] = { ["NA"] = 2; ["NAME"] = " - Hunter - " };
 [317] = { ["NA"] = 2; ["NAME"] = " - Rune-keeper - " };
@@ -409,4 +410,4 @@ _DEED_CATEGORIES = {
 [343] = { ["TIER"] = 0; ["NAME"] = "Hatokáli Fells"; };
 };
 
--- Last used: 361
+-- Last used: 362

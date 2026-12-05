@@ -33,6 +33,11 @@ v3.3.2 changes:
     Class/Race/Epic:
         Reputation:
             Correctly marked Veil of the Nine baubles as Veil of the Nine deeds.
+    The War:
+        Removed Monster deeds accidentally included in free peoples list:
+            The War / Osgiliath / The Battle for Osgiliath
+            The War / Ettenmoors / Frame: Season of Destruction Frame (Season 7)
+            The War / Ettenmoors / Frame: Season of Renewed Aggression Frame (Season 8)
 
 v3.3.1 changes:
     Deeds: Updated through U49.7

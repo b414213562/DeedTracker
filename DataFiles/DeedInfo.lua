@@ -1516,20 +1516,15 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
            [17] = {["ID"] = 1879509059; }; -- Title: The Spirit's Guide
            [18] = {["CAT_ID"] = 342; }; -- - Season 6: Rivals -
            [19] = {["ID"] = 1879523597; }; -- Title: Bastion of Light
-           [20] = {["CAT_ID"] = 349; }; -- - Season 7: Destruction -
-           [21] = {["ID"] = 1879526227; }; -- Frame: Season of Destruction Frame
-           [22] = {["CAT_ID"] = 352; }; -- - Season 8: Renewed Aggression -
-           [23] = {["ID"] = 1879531405; }; -- Frame: Season of Renewed Aggression Frame
         };
         -- Osgiliath
         [W_OSGILIATH] = {
-            [1] = {["ID"] = 1879326392; }; -- The Battle for Osgiliath
-            [2] = {["ID"] = 1879326399; }; -- Quest of the Court of Anárion -- Tier 3
-            [3] = {["ID"] = 1879326396; ["TIER"] = 1; }; -- Quest of the Court of Anárion -- Tier 2
-            [4] = {["ID"] = 1879326410; ["TIER"] = 2; }; -- Quest of the Court of Anárion -- Tier 1
-            [5] = {["ID"] = 1879326398; }; -- Quest of the Palace of Eldacar -- Tier 3
-            [6] = {["ID"] = 1879326401; ["TIER"] = 1; }; -- Quest of the Palace of Eldacar -- Tier 2
-            [7] = {["ID"] = 1879326404; ["TIER"] = 2; }; -- Quest of the Palace of Eldacar -- Tier 1
+            [1] = {["ID"] = 1879326399; }; -- Quest of the Court of Anárion -- Tier 3
+            [2] = {["ID"] = 1879326396; ["TIER"] = 1; }; -- Quest of the Court of Anárion -- Tier 2
+            [3] = {["ID"] = 1879326410; ["TIER"] = 2; }; -- Quest of the Court of Anárion -- Tier 1
+            [4] = {["ID"] = 1879326398; }; -- Quest of the Palace of Eldacar -- Tier 3
+            [5] = {["ID"] = 1879326401; ["TIER"] = 1; }; -- Quest of the Palace of Eldacar -- Tier 2
+            [6] = {["ID"] = 1879326404; ["TIER"] = 2; }; -- Quest of the Palace of Eldacar -- Tier 1
         };
     };
     -- Class/Race/Epic

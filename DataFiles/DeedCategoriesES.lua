@@ -187,6 +187,8 @@ _DEED_CATEGORIES = {
 [330] = { ["NAME"] = "- Season 5: Spirits -"; };
 [342] = { ["NAME"] = "- Season 6: Rivals -"; };
 [349] = { ["NAME"] = "- Season 7: Destruction -"; };
+[352] = { ["NAME"] = "- Season 8: Renewed Aggression -"; };
+[362] = { ["NAME"] = "- Season 9: Anguish -"; };
 -- Class
 [318] = { ["NA"] = 2; ["NAME"] = " - Cazador - " };
 [317] = { ["NA"] = 2; ["NAME"] = " - Maestro rúnico - " };
