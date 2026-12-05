@@ -406,7 +406,7 @@ _DEED_CATEGORIES = {
 [338] = { ["TIER"] = 1; ["NAME"] = "Kighân"; };
 [339] = { ["TIER"] = 1; ["NAME"] = "An Shêru"; };
 [340] = { ["TIER"] = 1; ["NAME"] = "Idagâl"; };
-[341] = { ["TIER"] = 1; ["NAME"] = "Mûr Ghala"; };
+[341] = { ["NAME"] = "Mûr Ghala"; };
 [343] = { ["TIER"] = 0; ["NAME"] = "Hatokáli Fells"; };
 };
 

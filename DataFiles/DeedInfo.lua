@@ -5408,80 +5408,80 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
            [19] = {["ID"] = 1879513649; ["TIER"] = 3; }; -- Wood-troll Slayer of Adagím (Advanced)
            [20] = {["ID"] = 1879513650; ["TIER"] = 4; }; -- Wood-troll Slayer of Adagím
            [21] = {["ID"] = 1879513791; ["TIER"] = 2; }; -- Tales of Adagím
-           [22] = {["ID"] = 1879521611; ["TIER"] = 1; }; -- Persistent Defender of Adagím
-           [23] = {["CAT_ID"] = 338; ["TIER"] = 1; }; -- Kighân
-           [24] = {["ID"] = 1879513787; ["TIER"] = 1; }; -- Rejuvenator of Kighân
-           [25] = {["ID"] = 1879513779; ["TIER"] = 2; }; -- Explorer of Kighân
-           [26] = {["ID"] = 1879513781; ["TIER"] = 3; }; -- Dangers in Kighân
-           [27] = {["ID"] = 1879513782; ["TIER"] = 3; }; -- Scouting Kighân
-           [28] = {["ID"] = 1879513701; ["TIER"] = 3; }; -- Treasure-seeker of Kighân
-           [29] = {["ID"] = 1879513706; ["TIER"] = 2; }; -- Slayer of Kighân
-           [30] = {["ID"] = 1879513660; ["TIER"] = 3; }; -- Tarsâri-bane of Kighân (Advanced)
-           [31] = {["ID"] = 1879513655; ["TIER"] = 4; }; -- Tarsâri-bane of Kighân
-           [32] = {["ID"] = 1879513656; ["TIER"] = 3; }; -- Bee-slayer of Kighân (Advanced)
-           [33] = {["ID"] = 1879513654; ["TIER"] = 4; }; -- Bee-slayer of Kighân
-           [34] = {["ID"] = 1879513661; ["TIER"] = 3; }; -- Brigand-bane of Kighân (Advanced)
-           [35] = {["ID"] = 1879513657; ["TIER"] = 4; }; -- Brigand-bane of Kighân
-           [36] = {["ID"] = 1879513662; ["TIER"] = 3; }; -- Goblin-bane of Kighân (Advanced)
-           [37] = {["ID"] = 1879513658; ["TIER"] = 4; }; -- Goblin-bane of Kighân
-           [38] = {["ID"] = 1879513648; ["TIER"] = 3; }; -- Ordâkhai-bane of Kighân (Advanced)
-           [39] = {["ID"] = 1879513652; ["TIER"] = 4; }; -- Ordâkhai-bane of Kighân
-           [40] = {["ID"] = 1879513643; ["TIER"] = 3; }; -- Spider-slayer of Kighân (Advanced)
-           [41] = {["ID"] = 1879513646; ["TIER"] = 4; }; -- Spider-slayer of Kighân
-           [42] = {["ID"] = 1879513792; ["TIER"] = 2; }; -- Tales of Kighân
-           [43] = {["ID"] = 1879521612; ["TIER"] = 1; }; -- Persistent Defender of Kighân
-           [44] = {["CAT_ID"] = 339; ["TIER"] = 1; }; -- An Shêru
-           [45] = {["ID"] = 1879513780; ["TIER"] = 1; }; -- Rejuvenator of An Shêru
-           [46] = {["ID"] = 1879513788; ["TIER"] = 2; }; -- Explorer of An Shêru
-           [47] = {["ID"] = 1879513789; ["TIER"] = 3; }; -- New Threats in An Shêru
-           [48] = {["ID"] = 1879513775; ["TIER"] = 3; }; -- Reclaiming An Shêru
-           [49] = {["ID"] = 1879513707; ["TIER"] = 3; }; -- Treasure-seeker of An Shêru
-           [50] = {["ID"] = 1879513697; ["TIER"] = 2; }; -- Slayer of An Shêru
-           [51] = {["ID"] = 1879513669; ["TIER"] = 3; }; -- Brigand-bane of An Shêru (Advanced)
-           [52] = {["ID"] = 1879513688; ["TIER"] = 4; }; -- Brigand-bane of An Shêru
-           [53] = {["ID"] = 1879513668; ["TIER"] = 3; }; -- Dead-slayer of An Shêru (Advanced)
-           [54] = {["ID"] = 1879513682; ["TIER"] = 4; }; -- Dead-slayer of An Shêru
-           [55] = {["ID"] = 1879513665; ["TIER"] = 3; }; -- Utûgi-bane of An Shêru (Advanced)
-           [56] = {["ID"] = 1879513674; ["TIER"] = 4; }; -- Utûgi-bane of An Shêru
-           [57] = {["ID"] = 1879513681; ["TIER"] = 3; }; -- Grodbog-slayer of An Shêru (Advanced)
-           [58] = {["ID"] = 1879513673; ["TIER"] = 4; }; -- Grodbog-slayer of An Shêru
-           [59] = {["ID"] = 1879513686; ["TIER"] = 3; }; -- Ordâkhai-bane of An Shêru (Advanced)
-           [60] = {["ID"] = 1879513671; ["TIER"] = 4; }; -- Ordâkhai-bane of An Shêru
-           [61] = {["ID"] = 1879513667; ["TIER"] = 3; }; -- Worm-bane of An Shêru (Advanced)
-           [62] = {["ID"] = 1879513684; ["TIER"] = 4; }; -- Worm-bane of An Shêru
-           [63] = {["ID"] = 1879513786; ["TIER"] = 2; }; -- Tales of An Shêru
-           [64] = {["ID"] = 1879521613; ["TIER"] = 1; }; -- Persistent Defender of An Shêru
-           [65] = {["CAT_ID"] = 340; ["TIER"] = 1; }; -- Idagâl
-           [66] = {["ID"] = 1879513783; ["TIER"] = 1; }; -- Renewer of Idagâl
-           [67] = {["ID"] = 1879513784; ["TIER"] = 2; }; -- Explorer of Idagâl
-           [68] = {["ID"] = 1879513793; ["TIER"] = 3; }; -- New Threats in Idagâl
-           [69] = {["ID"] = 1879513776; ["TIER"] = 3; }; -- Reclaiming Idagâl
-           [70] = {["ID"] = 1879513699; ["TIER"] = 3; }; -- Treasure-seeker of Idagâl
-           [71] = {["ID"] = 1879513700; ["TIER"] = 2; }; -- Slayer of Idagâl
-           [72] = {["ID"] = 1879513670; ["TIER"] = 3; }; -- Brigand-bane of Idagâl (Advanced)
-           [73] = {["ID"] = 1879513680; ["TIER"] = 4; }; -- Brigand-bane of Idagâl
-           [74] = {["ID"] = 1879513683; ["TIER"] = 3; }; -- Cobra-slayer of Idagâl (Advanced)
-           [75] = {["ID"] = 1879513676; ["TIER"] = 4; }; -- Cobra-slayer of Idagâl
-           [76] = {["ID"] = 1879513672; ["TIER"] = 3; }; -- Drake-slayer of Idagâl (Advanced)
-           [77] = {["ID"] = 1879513685; ["TIER"] = 4; }; -- Drake-slayer of Idagâl
-           [78] = {["ID"] = 1879513675; ["TIER"] = 3; }; -- Utûgi-bane of Idagâl (Advanced)
-           [79] = {["ID"] = 1879513687; ["TIER"] = 4; }; -- Utûgi-bane of Idagâl
-           [80] = {["ID"] = 1879513677; ["TIER"] = 3; }; -- Kergrim-slayer of Idagâl (Advanced)
-           [81] = {["ID"] = 1879513678; ["TIER"] = 4; }; -- Kergrim-slayer of Idagâl
-           [82] = {["ID"] = 1879513679; ["TIER"] = 3; }; -- Ordâkhai-bane of Idagâl (Advanced)
-           [83] = {["ID"] = 1879513666; ["TIER"] = 4; }; -- Ordâkhai-bane of Idagâl
-           [84] = {["ID"] = 1879513777; ["TIER"] = 2; }; -- Tales of Idagâl
-           [85] = {["ID"] = 1879521614; ["TIER"] = 1; }; -- Persistent Defender of Idagâl
-           [86] = {["CAT_ID"] = 341; }; -- Mûr Ghala
-           [87] = {["ID"] = 1879514041; }; -- Hunter of Mûr Ghala
-           [88] = {["ID"] = 1879514045; ["TIER"] = 1; }; -- Adversaries of Adagím
-           [89] = {["ID"] = 1879514044; ["TIER"] = 1; }; -- Combatants of Kighân
-           [90] = {["ID"] = 1879514039; ["TIER"] = 1; }; -- Enemies of An Shêru
-           [91] = {["ID"] = 1879514047; ["TIER"] = 1; }; -- Invaders of Idagâl
-           [92] = {["ID"] = 1879514046; }; -- Defender of Adagím
-           [93] = {["ID"] = 1879514040; }; -- Defender of Kighân
-           [94] = {["ID"] = 1879514042; }; -- Defender of An Shêru
-           [95] = {["ID"] = 1879514043; }; -- Defender of Idagâl
+           [22] = {["CAT_ID"] = 338; ["TIER"] = 1; }; -- Kighân
+           [23] = {["ID"] = 1879513787; ["TIER"] = 1; }; -- Rejuvenator of Kighân
+           [24] = {["ID"] = 1879513779; ["TIER"] = 2; }; -- Explorer of Kighân
+           [25] = {["ID"] = 1879513781; ["TIER"] = 3; }; -- Dangers in Kighân
+           [26] = {["ID"] = 1879513782; ["TIER"] = 3; }; -- Scouting Kighân
+           [27] = {["ID"] = 1879513701; ["TIER"] = 3; }; -- Treasure-seeker of Kighân
+           [28] = {["ID"] = 1879513706; ["TIER"] = 2; }; -- Slayer of Kighân
+           [29] = {["ID"] = 1879513660; ["TIER"] = 3; }; -- Tarsâri-bane of Kighân (Advanced)
+           [30] = {["ID"] = 1879513655; ["TIER"] = 4; }; -- Tarsâri-bane of Kighân
+           [31] = {["ID"] = 1879513656; ["TIER"] = 3; }; -- Bee-slayer of Kighân (Advanced)
+           [32] = {["ID"] = 1879513654; ["TIER"] = 4; }; -- Bee-slayer of Kighân
+           [33] = {["ID"] = 1879513661; ["TIER"] = 3; }; -- Brigand-bane of Kighân (Advanced)
+           [34] = {["ID"] = 1879513657; ["TIER"] = 4; }; -- Brigand-bane of Kighân
+           [35] = {["ID"] = 1879513662; ["TIER"] = 3; }; -- Goblin-bane of Kighân (Advanced)
+           [36] = {["ID"] = 1879513658; ["TIER"] = 4; }; -- Goblin-bane of Kighân
+           [37] = {["ID"] = 1879513648; ["TIER"] = 3; }; -- Ordâkhai-bane of Kighân (Advanced)
+           [38] = {["ID"] = 1879513652; ["TIER"] = 4; }; -- Ordâkhai-bane of Kighân
+           [39] = {["ID"] = 1879513643; ["TIER"] = 3; }; -- Spider-slayer of Kighân (Advanced)
+           [40] = {["ID"] = 1879513646; ["TIER"] = 4; }; -- Spider-slayer of Kighân
+           [41] = {["ID"] = 1879513792; ["TIER"] = 2; }; -- Tales of Kighân
+           [42] = {["CAT_ID"] = 339; ["TIER"] = 1; }; -- An Shêru
+           [43] = {["ID"] = 1879513780; ["TIER"] = 1; }; -- Rejuvenator of An Shêru
+           [44] = {["ID"] = 1879513788; ["TIER"] = 2; }; -- Explorer of An Shêru
+           [45] = {["ID"] = 1879513789; ["TIER"] = 3; }; -- New Threats in An Shêru
+           [46] = {["ID"] = 1879513775; ["TIER"] = 3; }; -- Reclaiming An Shêru
+           [47] = {["ID"] = 1879513707; ["TIER"] = 3; }; -- Treasure-seeker of An Shêru
+           [48] = {["ID"] = 1879513697; ["TIER"] = 2; }; -- Slayer of An Shêru
+           [49] = {["ID"] = 1879513669; ["TIER"] = 3; }; -- Brigand-bane of An Shêru (Advanced)
+           [50] = {["ID"] = 1879513688; ["TIER"] = 4; }; -- Brigand-bane of An Shêru
+           [51] = {["ID"] = 1879513668; ["TIER"] = 3; }; -- Dead-slayer of An Shêru (Advanced)
+           [52] = {["ID"] = 1879513682; ["TIER"] = 4; }; -- Dead-slayer of An Shêru
+           [53] = {["ID"] = 1879513665; ["TIER"] = 3; }; -- Utûgi-bane of An Shêru (Advanced)
+           [54] = {["ID"] = 1879513674; ["TIER"] = 4; }; -- Utûgi-bane of An Shêru
+           [55] = {["ID"] = 1879513681; ["TIER"] = 3; }; -- Grodbog-slayer of An Shêru (Advanced)
+           [56] = {["ID"] = 1879513673; ["TIER"] = 4; }; -- Grodbog-slayer of An Shêru
+           [57] = {["ID"] = 1879513686; ["TIER"] = 3; }; -- Ordâkhai-bane of An Shêru (Advanced)
+           [58] = {["ID"] = 1879513671; ["TIER"] = 4; }; -- Ordâkhai-bane of An Shêru
+           [59] = {["ID"] = 1879513667; ["TIER"] = 3; }; -- Worm-bane of An Shêru (Advanced)
+           [60] = {["ID"] = 1879513684; ["TIER"] = 4; }; -- Worm-bane of An Shêru
+           [61] = {["ID"] = 1879513786; ["TIER"] = 2; }; -- Tales of An Shêru
+           [62] = {["CAT_ID"] = 340; ["TIER"] = 1; }; -- Idagâl
+           [63] = {["ID"] = 1879513783; ["TIER"] = 1; }; -- Renewer of Idagâl
+           [64] = {["ID"] = 1879513784; ["TIER"] = 2; }; -- Explorer of Idagâl
+           [65] = {["ID"] = 1879513793; ["TIER"] = 3; }; -- New Threats in Idagâl
+           [66] = {["ID"] = 1879513776; ["TIER"] = 3; }; -- Reclaiming Idagâl
+           [67] = {["ID"] = 1879513699; ["TIER"] = 3; }; -- Treasure-seeker of Idagâl
+           [68] = {["ID"] = 1879513700; ["TIER"] = 2; }; -- Slayer of Idagâl
+           [69] = {["ID"] = 1879513670; ["TIER"] = 3; }; -- Brigand-bane of Idagâl (Advanced)
+           [70] = {["ID"] = 1879513680; ["TIER"] = 4; }; -- Brigand-bane of Idagâl
+           [71] = {["ID"] = 1879513683; ["TIER"] = 3; }; -- Cobra-slayer of Idagâl (Advanced)
+           [72] = {["ID"] = 1879513676; ["TIER"] = 4; }; -- Cobra-slayer of Idagâl
+           [73] = {["ID"] = 1879513672; ["TIER"] = 3; }; -- Drake-slayer of Idagâl (Advanced)
+           [74] = {["ID"] = 1879513685; ["TIER"] = 4; }; -- Drake-slayer of Idagâl
+           [75] = {["ID"] = 1879513675; ["TIER"] = 3; }; -- Utûgi-bane of Idagâl (Advanced)
+           [76] = {["ID"] = 1879513687; ["TIER"] = 4; }; -- Utûgi-bane of Idagâl
+           [77] = {["ID"] = 1879513677; ["TIER"] = 3; }; -- Kergrim-slayer of Idagâl (Advanced)
+           [78] = {["ID"] = 1879513678; ["TIER"] = 4; }; -- Kergrim-slayer of Idagâl
+           [79] = {["ID"] = 1879513679; ["TIER"] = 3; }; -- Ordâkhai-bane of Idagâl (Advanced)
+           [80] = {["ID"] = 1879513666; ["TIER"] = 4; }; -- Ordâkhai-bane of Idagâl
+           [81] = {["ID"] = 1879513777; ["TIER"] = 2; }; -- Tales of Idagâl
+           [82] = {["CAT_ID"] = 341; }; -- Mûr Ghala
+           [83] = {["ID"] = 1879514041; }; -- Hunter of Mûr Ghala
+           [84] = {["ID"] = 1879514045; ["TIER"] = 1; }; -- Adversaries of Adagím
+           [85] = {["ID"] = 1879514044; ["TIER"] = 1; }; -- Combatants of Kighân
+           [86] = {["ID"] = 1879514039; ["TIER"] = 1; }; -- Enemies of An Shêru
+           [87] = {["ID"] = 1879514047; ["TIER"] = 1; }; -- Invaders of Idagâl
+           [88] = {["ID"] = 1879514046; }; -- Defender of Adagím
+           [89] = {["ID"] = 1879521611; }; -- Persistent Defender of Adagím
+           [90] = {["ID"] = 1879514040; }; -- Defender of Kighân
+           [91] = {["ID"] = 1879521612; }; -- Persistent Defender of Kighân
+           [92] = {["ID"] = 1879514042; }; -- Defender of An Shêru
+           [93] = {["ID"] = 1879521613; }; -- Persistent Defender of An Shêru
+           [94] = {["ID"] = 1879514043; }; -- Defender of Idagâl
+           [95] = {["ID"] = 1879521614; }; -- Persistent Defender of Idagâl
            [96] = {["ID"] = 1879513808; }; -- Explorer of Mûr Ghala
            [97] = {["ID"] = 1879513705; }; -- Treasure-seeker of Mûr Ghala
            [98] = {["ID"] = 1879513698; }; -- Slayer of Mûr Ghala
@@ -5489,7 +5489,7 @@ _DEED_LOG_PAGE_TAB_CONTENTS = {
           [100] = {["ID"] = 1879513694; }; -- Brigand-bane of Mûr Ghala
           [101] = {["ID"] = 1879513695; }; -- Nightmare of the Ordâkhai
           [102] = {["ID"] = 1879513696; }; -- Spider-slayer of Mûr Ghala
-          [103] = {["ID"] = 1879513703; }; -- Orc-slayer of Mûr Ghala          
+          [103] = {["ID"] = 1879513703; }; -- Orc-slayer of Mûr Ghala
           [104] = {["CAT_ID"] = 343; }; -- Hatokáli Fells
           [105] = {["ID"] = 1879524266; }; -- Rejuvenator of Hatokáli Fells
           [106] = {["ID"] = 1879524262; ["TIER"] = 1; }; -- Explorer of Hatokáli Fells

@@ -45,6 +45,9 @@ v3.3.1 changes:
                 Added Nazgûl Decoration deeds
                 Correctly marked Veil of the Nine baubles as Veil of the Nine deeds.
                 Added Têtikir, Scouts of Draugardh, and Khemozêl Clan deeds
+        Haradwaith:
+            Mûr Ghala:
+                Fixed hierarchy for Persistent Defender deeds - they should not have been under Rejuvenator of Mûr Ghala
         Mordor:
             Draugardh:
                 Added Heledhris, Parth Rhavas, Nan Ogol, and general Draugardh deeds.
