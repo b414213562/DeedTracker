@@ -740,7 +740,7 @@ function GetDeedSkipInfo(character, currentDeed)
         hideDeed = true;
     end
 
-    if (isVeilOfTheNine and not isVeilOfTheNineActive) then
+    if (isVeilOfTheNine and not isVeilOfTheNineActive and not isCompleted) then
         hideDeed = true;
     end
 
