@@ -29,7 +29,7 @@ If I do not respond within two months, then you have my permission to request co
 In the meantime, feel free to submit patches for any of my plugins if you spot something that needs fixing or improving!
 
 v3.3.1 changes:
-    Deeds: Updated through U50.3 Wolves of Mordor
+    Deeds: Updated through U50.3 Wolves of Mordor:
         The War:
             Removed Monster deeds accidentally included in free peoples list:
                 The War / Osgiliath / The Battle for Osgiliath
@@ -37,10 +37,25 @@ v3.3.1 changes:
         Class/Race/Epic:
             Race & Social:
                 Added Neighbours deeds
+            Epic:
+                Added Wolves of Mordor deeds
+                Removed 140 Valar deeds
             Reputation:
                 Fixed order issue for hard-tack deeds
                 Added Nazgûl Decoration deeds
                 Correctly marked Veil of the Nine baubles as Veil of the Nine deeds.
+                Added Têtikir, Scouts of Draugardh, and Khemozêl Clan deeds
+        Mordor:
+            Draugardh:
+                Added Heledhris, Parth Rhavas, Nan Ogol, and general Draugardh deeds.
+    Bugs:
+        Fixed issue where completed Veil of the Nine deeds would not show up when the server is not marked as a Veil of the Nine server.
+    UI:
+        Disambiguate Dialog: tweaked layout so all text is visible.
+    Import:
+        Added capability to intentionally ignore certain deeds from LOTRO Companion. (In this case the 140 Valar unlocks)
+    Other:
+        Added additional Spanish UI translations.
 
 v3.3.0 changes:
     Deeds:
