@@ -1,0 +1,70 @@
+Deed Tracker version 3.3.1 is now available at [url=https://www.lotrointerface.com/downloads/info1139-DeedTracker.html]lotrointerface.com[/url].
+
+This release adds deeds from Update 50: Wolves of Mordor and other smaller changes!
+
+Version 3.3.1 release notes:
+
+Deeds: Updated through U50.3 Wolves of Mordor:
+[list]
+    [*] The War:
+    [list]
+        [*] Removed Monster deeds accidentally included in free peoples list:
+        [list]
+            [*] The War / Osgiliath / The Battle for Osgiliath
+            [*] The War / Ettenmoors / Frame: Season of Destruction Frame (Season 7)
+        [/list]
+    [/list]
+    [*] Class/Race/Epic:
+    [list]
+        [*] Race & Social:
+        [list]
+            [*] Added Neighbours deeds
+        [/list]
+        [*] Epic:
+        [list]
+            [*] Added Wolves of Mordor deeds
+            [*] Removed 140 Valar deeds
+        [/list]
+        [*] Reputation:
+        [list]
+            [*] Fixed order issue for hard-tack deeds
+            [*] Added Nazgûl Decoration deeds
+            [*] Correctly marked Veil of the Nine baubles as Veil of the Nine deeds.
+            [*] Added Têtikir, Scouts of Draugardh, and Khemozêl Clan deeds
+        [/list]
+    [/list]
+    [*] Haradwaith:
+    [list]
+        [*] Mûr Ghala:
+        [list]
+            [*] Fixed hierarchy for Persistent Defender deeds - they should not have been under Rejuvenator of Mûr Ghala
+        [/list]
+    [/list]
+    [*] Mordor:
+    [list]
+        [*] Draugardh:
+        [list]
+            [*] Added Heledhris, Parth Rhavas, Nan Ogol, and general Draugardh deeds.
+        [/list]
+    [/list]
+[/list]
+
+Bugs:
+[list]
+    [*] Fixed issue where completed Veil of the Nine deeds would not show up when the server is not marked as a Veil of the Nine server.
+[/list]
+
+UI:
+[list]
+    [*] Disambiguate Dialog: tweaked layout so all text is visible.
+[/list]
+
+Import:
+[list]
+    [*] Added capability to intentionally ignore certain deeds from LOTRO Companion. (In this case the 140 Valar unlocks)
+[/list]
+
+Other:
+[list]
+    [*] Added additional Spanish UI translations.
+[/list]
