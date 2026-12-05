@@ -28,28 +28,19 @@ If you would like to take over management of one of my plugins, please first sen
 If I do not respond within two months, then you have my permission to request control of a plugin or patch of mine on lotrointerface.com.
 In the meantime, feel free to submit patches for any of my plugins if you spot something that needs fixing or improving!
 
-v3.3.2 changes:
-    Deeds: Updated through U50.3 Wolves of Mordor
-    Class/Race/Epic:
-        Reputation:
-            Correctly marked Veil of the Nine baubles as Veil of the Nine deeds.
-    The War:
-        Removed Monster deeds accidentally included in free peoples list:
-            The War / Osgiliath / The Battle for Osgiliath
-            The War / Ettenmoors / Frame: Season of Destruction Frame (Season 7)
-            The War / Ettenmoors / Frame: Season of Renewed Aggression Frame (Season 8)
-
 v3.3.1 changes:
-    Deeds: Updated through U49.7
+    Deeds: Updated through U50.3 Wolves of Mordor
         The War:
-            Ettenmoors:
-                Added Season 8 frame deed
+            Removed Monster deeds accidentally included in free peoples list:
+                The War / Osgiliath / The Battle for Osgiliath
+                The War / Ettenmoors / Frame: Season of Destruction Frame (Season 7)
         Class/Race/Epic:
             Race & Social:
                 Added Neighbours deeds
             Reputation:
                 Fixed order issue for hard-tack deeds
                 Added Nazgûl Decoration deeds
+                Correctly marked Veil of the Nine baubles as Veil of the Nine deeds.
 
 v3.3.0 changes:
     Deeds:
