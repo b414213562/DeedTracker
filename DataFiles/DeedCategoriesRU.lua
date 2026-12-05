@@ -88,9 +88,6 @@ _DEED_CATEGORIES = {
 [73] = { ["TIER"] = 1; ["NAME"] = "Даргнакх на свободе"; };
 [74] = { ["TIER"] = 1; ["NAME"] = "Башня Ортханк"; };
 [75] = { ["NAME"] = "Логово Драйгоха"; };
-[73] = { ["TIER"] = 1; ["NAME"] = "Даргнакх на свободе"; };
-[74] = { ["TIER"] = 1; ["NAME"] = "Башня Ортханк"; };
-[75] = { ["NAME"] = "Логово Драйгоха"; };
 [76] = { ["NAME"] = "Not Actively Achievable"; };
 -- Instances / The Road to Erebor
 [77] = { ["TIER"] = 1; ["NAME"] = "Великий гоблин"; };
@@ -219,12 +216,6 @@ _DEED_CATEGORIES = {
 [147] = { ["NAME"] = "Хобнаниган и Охота за сокровищами"; };
 [148] = { ["NAME"] = "Эль & Таверна"; };
 [149] = { ["NAME"] = "Разное"; };
-[144] = { ["NAME"] = "Spring Festival"; };
-[145] = { ["NAME"] = "- Большое пчелиное дело -"; };
-[146] = { ["NAME"] = "Farmers Faire and Spring Festival"; };
-[147] = { ["NAME"] = "Hobnanigans and Treasure Hunt"; };
-[148] = { ["NAME"] = "Ale Association & Inn League"; };
-[149] = { ["NAME"] = "Miscellaneous"; };
 [150] = { ["NAME"] = "Коллекция"; };
 [151] = { ["NAME"] = "- Охота за сокровищами -"; };
 [152] = { ["LEGENDARY"] = true; ["NAME"] = "Деяния легендарного сервера"; };
