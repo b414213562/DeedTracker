@@ -333,8 +333,8 @@ _DEED_CATEGORIES = {
 [306] = { ["NAME"] = "- Crafting Events -"; };
 [289] = { ["TIER"] = 1; ["NAME"] = "- The Combe Forester Event -"; };
 [307] = { ["TIER"] = 1; ["NAME"] = "- The Hard Tack Crafting Event -" };
-[305] = { ["NAME"] = "- Veil of the Nine -"; };
-[344] = { ["NAME"] = "- Veil of the Nine - Baubles"; };
+[305] = { ["VEIL_OF_THE_NINE"] = true; ["NAME"] = "- Veil of the Nine -"; };
+[344] = { ["VEIL_OF_THE_NINE"] = true; ["NAME"] = "- Veil of the Nine - Baubles"; };
 -- Class/Race/Epic / Allegiances
 [244] = { ["MIN_LVL"] = "110"; ["NAME"] = "- Durin's Folk -"; };
 [245] = { ["MIN_LVL"] = "110"; ["NAME"] = "- The Court of Lothlórien -"; };

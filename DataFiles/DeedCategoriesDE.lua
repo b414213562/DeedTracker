@@ -327,8 +327,8 @@ _DEED_CATEGORIES = {
 [306] = { ["NAME"] = "- Crafting Events -"; };
 [289] = { ["TIER"] = 1; ["NAME"] = "- The Combe Forester Event -"; };
 [307] = { ["TIER"] = 1; ["NAME"] = "- The Hard Tack Crafting Event -" };
-[305] = { ["NAME"] = "- Der Schleier der Neun -"; };
-[344] = { ["NAME"] = "- Der Schleier der Neun - Talismane"; };
+[305] = { ["VEIL_OF_THE_NINE"] = true; ["NAME"] = "- Der Schleier der Neun -"; };
+[344] = { ["VEIL_OF_THE_NINE"] = true; ["NAME"] = "- Der Schleier der Neun - Talismane"; };
 -- Class/Race/Epic / Allegiances
 [244] = { ["MIN_LVL"] = "110"; ["NAME"] = "- Durins Volk -"; };
 [245] = { ["MIN_LVL"] = "110"; ["NAME"] = "- Der Hof von Lothlórien -"; };

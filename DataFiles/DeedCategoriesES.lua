@@ -327,8 +327,8 @@ _DEED_CATEGORIES = {
 [306] = { ["NAME"] = "- Eventos de artesanía -"; };
 [289] = { ["TIER"] = 1; ["NAME"] = "- El evento de leñadores de Combe -"; };
 [307] = { ["TIER"] = 1; ["NAME"] = "- El evento Galletas Duras -" };
-[305] = { ["NAME"] = "- Velo de los Nueve -"; };
-[344] = { ["NAME"] = "- Velo de los Nueve - Baratijas"; };
+[305] = { ["VEIL_OF_THE_NINE"] = true; ["NAME"] = "- Velo de los Nueve -"; };
+[344] = { ["VEIL_OF_THE_NINE"] = true; ["NAME"] = "- Velo de los Nueve - Baratijas"; };
 -- Class/Race/Epic / Allegiances
 [244] = { ["MIN_LVL"] = "110"; ["NAME"] = "- Pueblo de Durin -"; };
 [245] = { ["MIN_LVL"] = "110"; ["NAME"] = "- Corte de Lothlórien -"; };
