@@ -1,5 +1,18 @@
 DeedTrackerNameAndVersion = "'Deed Tracker' v" .. Plugins["Deed Tracker"]:GetVersion();
 
+SEND_TO_FELLOWSHIP = 1;
+SEND_TO_RAID = 2;
+SEND_TO_KINSHIP = 3;
+SEND_TO_SAY = 4;
+SEND_TO_USERCHAT1 = 5;
+SEND_TO_USERCHAT2 = 6;
+SEND_TO_USERCHAT3 = 7;
+SEND_TO_USERCHAT4 = 8;
+SEND_TO_USERCHAT5 = 9;
+SEND_TO_USERCHAT6 = 10;
+SEND_TO_USERCHAT7 = 11;
+SEND_TO_USERCHAT8 = 12;
+
 _LANG = {
 
     -- ["STRINGNAME"] =     {["EN"] = "";  ["FR"] = "";    ["DE"] = "";    ["RU"] = "";    ["ES"] = "";};
@@ -699,7 +712,7 @@ _LANG = {
             ["ES"] = "¡completó %s!";
         };
         ["SEND_TO_CHANNELS"] = {
-            [1] =  {
+            [SEND_TO_FELLOWSHIP] =  {
                 ["NAME"] = {
                     ["EN"] = "Fellowship";
                     ["DE"] = "Gefährtengruppe";
@@ -713,7 +726,7 @@ _LANG = {
                     ["ES"] = "/f ";
                 };
             };
-            [2] =  {
+            [SEND_TO_RAID] =  {
                 ["NAME"] = {
                     ["EN"] = "Raid";
                     ["DE"] = "Schlachtzug";
@@ -727,7 +740,7 @@ _LANG = {
                     ["ES"] = "/ra ";
                 };
             };
-            [3] =  {
+            [SEND_TO_KINSHIP] =  {
                 ["NAME"] = {
                     ["EN"] = "Kinship";
                     ["DE"] = "Sippe";
@@ -741,7 +754,7 @@ _LANG = {
                     ["ES"] = "/k ";
                 };
             };
-            [4] =  {
+            [SEND_TO_SAY] =  {
                 ["NAME"] = {
                     ["EN"] = "Say";
                     ["DE"] = "Sagen";
@@ -756,7 +769,7 @@ _LANG = {
                     ["ES"] = "/decir ";
                 };
             };
-            [5] =  {
+            [SEND_TO_USERCHAT1] =  {
                 ["NAME"] = {
                     ["EN"] = "User Chat 1";
                     ["DE"] = "Benutzerchat 1";
@@ -771,7 +784,7 @@ _LANG = {
                     ["ES"] = "/uc1 ";
                 };
             };
-            [6] =  {
+            [SEND_TO_USERCHAT2] =  {
                 ["NAME"] = {
                     ["EN"] = "User Chat 2";
                     ["DE"] = "Benutzerchat 2";
@@ -786,7 +799,7 @@ _LANG = {
                     ["ES"] = "/uc2 ";
                 };
             };
-            [7] =  {
+            [SEND_TO_USERCHAT3] =  {
                 ["NAME"] = {
                     ["EN"] = "User Chat 3";
                     ["DE"] = "Benutzerchat 3";
@@ -801,7 +814,7 @@ _LANG = {
                     ["ES"] = "/uc3 ";
                 };
             };
-            [8] =  {
+            [SEND_TO_USERCHAT4] =  {
                 ["NAME"] = {
                     ["EN"] = "User Chat 4";
                     ["DE"] = "Benutzerchat 4";
@@ -816,7 +829,7 @@ _LANG = {
                     ["ES"] = "/uc4 ";
                 };
             };
-            [9] =  {
+            [SEND_TO_USERCHAT5] =  {
                 ["NAME"] = {
                     ["EN"] = "User Chat 5";
                     ["DE"] = "Benutzerchat 5";
@@ -831,7 +844,7 @@ _LANG = {
                     ["ES"] = "/uc5 ";
                 };
             };
-            [10] = {
+            [SEND_TO_USERCHAT6] = {
                 ["NAME"] = {
                     ["EN"] = "User Chat 6";
                     ["DE"] = "Benutzerchat 6";
@@ -846,7 +859,7 @@ _LANG = {
                     ["ES"] = "/uc6 ";
                 };
             };
-            [11] = {
+            [SEND_TO_USERCHAT7] = {
                 ["NAME"] = {
                     ["EN"] = "User Chat 7";
                     ["DE"] = "Benutzerchat 7";
@@ -861,7 +874,7 @@ _LANG = {
                     ["ES"] = "/uc7 ";
                 };
             };
-            [12] = {
+            [SEND_TO_USERCHAT8] = {
                 ["NAME"] = {
                     ["EN"] = "User Chat 8";
                     ["DE"] = "Benutzerchat 8";

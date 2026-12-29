@@ -224,7 +224,7 @@ function CompletionWindow:GetAlias(deed)
     local deedColorEnd = "</rgb>";
 
     local isSay = false;
-    if (SETTINGS.COMPLETEWIN.SEND_TO_CHANNEL_NUM == 4) then
+    if (SETTINGS.COMPLETEWIN.SEND_TO_CHANNEL_NUM == SEND_TO_SAY) then
         isSay = true;
     end
 
