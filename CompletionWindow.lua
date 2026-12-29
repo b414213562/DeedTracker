@@ -71,6 +71,10 @@ function CompletionWindow:CreateWindow()
         table.insert(channels, GetString(_LANG.COMPLETE_WIN.SEND_TO_CHANNELS[i].NAME));
     end
 
+    -- Fix up bad values in the save file before trying to use it:
+    if (not _LANG.COMPLETE_WIN.SEND_TO_CHANNELS[SETTINGS.COMPLETEWIN.SEND_TO_CHANNEL_NUM]) then
+        SETTINGS.COMPLETEWIN.SEND_TO_CHANNEL_NUM = SEND_TO_FELLOWSHIP;
+    end
     local channelNum = SETTINGS.COMPLETEWIN.SEND_TO_CHANNEL_NUM;
     self.channel = GetString(_LANG.COMPLETE_WIN.SEND_TO_CHANNELS[channelNum].SHORTCUT);
     self.sendToDropDown = DropDown.Create(channels,GetString(_LANG.COMPLETE_WIN.SEND_TO_CHANNELS[channelNum].NAME));
