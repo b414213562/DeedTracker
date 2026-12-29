@@ -1,0 +1,21 @@
+Deed Tracker version 3.3.2 is now available at [url=https://www.lotrointerface.com/downloads/info1139-DeedTracker.html]lotrointerface.com[/url].
+
+This release fixes a bug and adds the new Yule deed "A Mostly Pleasant Party".
+
+Version 3.3.2 release notes:
+
+Deeds:
+    [list]
+    [*] Class/Race/Epic:
+        [list]
+        [*] Race & Social:
+            [list]
+            [*] Added Yule 2026's "A Mostly Pleasant Party"
+            [/list]
+        [/list]
+    [/list]
+
+Bugs:
+[list]
+    [*] Fixed issue where a bad send-to channel value would stop the plugin from loading.
+[/list]
