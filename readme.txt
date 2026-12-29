@@ -28,6 +28,10 @@ If you would like to take over management of one of my plugins, please first sen
 If I do not respond within two months, then you have my permission to request control of a plugin or patch of mine on lotrointerface.com.
 In the meantime, feel free to submit patches for any of my plugins if you spot something that needs fixing or improving!
 
+v3.3.2 changes:
+    Bugs:
+        Fixed issue where a bad send-to channel value would stop the plugin from loading.
+
 v3.3.1 changes:
     Deeds: Updated through U50.3 Wolves of Mordor:
         The War:
