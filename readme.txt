@@ -29,6 +29,10 @@ If I do not respond within two months, then you have my permission to request co
 In the meantime, feel free to submit patches for any of my plugins if you spot something that needs fixing or improving!
 
 v3.3.2 changes:
+    Deeds:
+        Class/Race/Epic:
+            Race & Social:
+                Added Yule 2026's "A Mostly Pleasant Party"
     Bugs:
         Fixed issue where a bad send-to channel value would stop the plugin from loading.
 
